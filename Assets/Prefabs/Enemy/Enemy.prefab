@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 379316105877029404}
   - component: {fileID: 8285780381231622480}
   - component: {fileID: 5702645759909943168}
+  - component: {fileID: 2080649722760418220}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -194,3 +195,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
   maxHealth: 30
+--- !u!114 &2080649722760418220
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4513809123530807282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc5bca894cf0df54dad0fb60463a325d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyContactDamage
+  contactDamage: 10
