@@ -8,6 +8,8 @@ public class AutoBow : MonoBehaviour
     public float attackRange = 7f;
     public float attackInterval = 0.8f;
 
+    public float projectileDamage = 10f;
+
     private float attackTimer;
 
     void Update()
@@ -71,7 +73,28 @@ public class AutoBow : MonoBehaviour
 
         if (projectile != null)
         {
+            projectile.damage = projectileDamage;
             projectile.Initialize(direction);
         }
     }
+
+
+    public void IncreaseDamage(float multiplier)
+    {
+        projectileDamage *= multiplier;
+    }
+
+    public void IncreaseRange(float multiplier)
+    {
+        attackRange *= multiplier;
+    }
+
+    public void IncreaseAttackSpeed(float multiplier)
+    {
+        if (multiplier <= 0f) return;
+
+        attackInterval /= multiplier;
+    }
+
+
 }

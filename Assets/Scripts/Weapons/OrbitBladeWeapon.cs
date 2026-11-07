@@ -149,4 +149,8 @@ public class OrbitBladeWeapon : MonoBehaviour
             }
         }
     }
+    public void IncreaseRange(float multiplier)
+    {
+        orbitRadius *= multiplier;
+    }
 }

@@ -1240,10 +1240,12 @@ GameObject:
   - component: {fileID: 1842834487}
   - component: {fileID: 1842834490}
   - component: {fileID: 1842834491}
-  - component: {fileID: 1842834492}
   - component: {fileID: 1842834493}
   - component: {fileID: 1842834494}
+  - component: {fileID: 1842834492}
   - component: {fileID: 1842834495}
+  - component: {fileID: 1842834496}
+  - component: {fileID: 1842834497}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -1335,7 +1337,7 @@ Transform:
   m_GameObject: {fileID: 1842834486}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.68, y: 0.71, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.8, y: 0.8, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -1420,6 +1422,7 @@ MonoBehaviour:
   arrowPrefab: {fileID: 6268203969235139479, guid: 5477581fa396c394fbbadac19d774844, type: 3}
   attackRange: 7
   attackInterval: 0.8
+  projectileDamage: 10
 --- !u!114 &1842834493
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1462,11 +1465,43 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 129cbed59d1594c45a4fe1090c89e718, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OrbitBladeWeapon
-  bladePrefab: {fileID: 0}
+  bladePrefab: {fileID: 1156053469524725159, guid: f855457ff0b7a3d40974bc66e90fcdef, type: 3}
   bladeCount: 2
   orbitRadius: 1.5
   rotationSpeed: 180
   damage: 8
+--- !u!114 &1842834496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1842834486}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0b62d5c56b55bc449ee5f1ef4b2ac5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RuneStaffWeapon
+  damage: 12
+  attackInterval: 1.5
+  attackRange: 6
+  chainCount: 2
+  chainRange: 3
+  chainDamageMultiplier: 0.75
+  lightningDuration: 0.15
+  lightningWidth: 0.08
+--- !u!114 &1842834497
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1842834486}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdf303442ed3e2e47ab7128bcfeff46e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CardEffectResolver
 --- !u!1 &1902371679
 GameObject:
   m_ObjectHideFlags: 0
@@ -1605,6 +1640,76 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!1 &2102779385
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2102779388}
+  - component: {fileID: 2102779387}
+  - component: {fileID: 2102779386}
+  m_Layer: 0
+  m_Name: CardSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2102779386
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2102779385}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53e1c626d14ec1740a1068da5ca3c20f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CardManager
+  deckManager: {fileID: 2102779387}
+  effectResolver: {fileID: 1842834497}
+  maxEnergy: 5
+  currentEnergy: 0
+--- !u!114 &2102779387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2102779385}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 843bc966eafb8ab40a3d9c67241892e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeckManager
+  startingDeck:
+  - {fileID: 11400000, guid: 6aaa267aa46c0334490561d4ac33f09d, type: 2}
+  - {fileID: 11400000, guid: 6aaa267aa46c0334490561d4ac33f09d, type: 2}
+  - {fileID: 11400000, guid: 8d1b3fb0aa588704595f242133a0518c, type: 2}
+  - {fileID: 11400000, guid: 8d1b3fb0aa588704595f242133a0518c, type: 2}
+  - {fileID: 11400000, guid: 2763c07fd995fc048a78ca77669230f2, type: 2}
+  - {fileID: 11400000, guid: 2763c07fd995fc048a78ca77669230f2, type: 2}
+  - {fileID: 11400000, guid: 247c43be119e9a045ad6c79d1bd8d24f, type: 2}
+  - {fileID: 11400000, guid: 247c43be119e9a045ad6c79d1bd8d24f, type: 2}
+--- !u!4 &2102779388
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2102779385}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1620,3 +1725,4 @@ SceneRoots:
   - {fileID: 79569865}
   - {fileID: 1270488153}
   - {fileID: 1095159645}
+  - {fileID: 2102779388}
