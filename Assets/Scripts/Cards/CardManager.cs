@@ -1,4 +1,5 @@
 
+using System;
 using UnityEngine;
 
 public class CardManager : MonoBehaviour
@@ -11,7 +12,14 @@ public class CardManager : MonoBehaviour
     public int maxEnergy = 5;
     public int currentEnergy;
 
-    private bool isCardPhase;
+    public bool IsCardPhase { get; private set; }
+
+    // UI listens to this event
+    public event Action OnCardUIChanged;
+
+    // WaveManager listens to this event
+    public event Action OnCardPhaseEnded;
+
     private float previousTimeScale = 1f;
 
     void Start()
@@ -21,18 +29,10 @@ public class CardManager : MonoBehaviour
 
     void Update()
     {
-        // C: enter or leave the test card phase
-        if (Input.GetKeyDown(KeyCode.C))
-        {
-            if (isCardPhase)
-                EndCardPhase();
-            else
-                StartCardPhase();
-        }
-
-        if (!isCardPhase)
+        if (!IsCardPhase)
             return;
 
+        // Keep keyboard shortcuts for debugging
         if (Input.GetKeyDown(KeyCode.Alpha1))
             PlayCard(0);
 
@@ -44,39 +44,45 @@ public class CardManager : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.Alpha4))
             PlayCard(3);
+
+        if (Input.GetKeyDown(KeyCode.C))
+            EndCardPhase();
     }
 
     public void StartCardPhase()
     {
-        if (isCardPhase || deckManager == null)
+        if (IsCardPhase ||
+            deckManager == null ||
+            effectResolver == null)
+        {
+            Debug.LogWarning(
+                "Cannot start card phase."
+            );
             return;
+        }
 
-        isCardPhase = true;
         previousTimeScale = Time.timeScale;
         Time.timeScale = 0f;
 
         currentEnergy = maxEnergy;
+        IsCardPhase = true;
 
         deckManager.DrawCards(4);
 
         Debug.Log("=== CARD PHASE STARTED ===");
-        Debug.Log("Energy: " + currentEnergy);
-        Debug.Log("Press 1-4 to play a card, C to finish.");
+
+        OnCardUIChanged?.Invoke();
     }
 
     public void PlayCard(int index)
     {
-        if (!isCardPhase || deckManager == null ||
-            effectResolver == null)
+        if (!IsCardPhase)
             return;
 
         CardData card = deckManager.GetCard(index);
 
         if (card == null)
-        {
-            Debug.Log("No card in this slot.");
             return;
-        }
 
         if (currentEnergy < card.energyCost)
         {
@@ -91,31 +97,36 @@ public class CardManager : MonoBehaviour
 
         Debug.Log(
             "Played: " + card.cardName +
-            " | Energy left: " + currentEnergy
+            " | Energy: " + currentEnergy
         );
 
-        deckManager.PrintHand();
+        OnCardUIChanged?.Invoke();
     }
 
     public void EndCardPhase()
     {
-        if (!isCardPhase)
+        if (!IsCardPhase)
             return;
 
         deckManager.DiscardHand();
 
-        isCardPhase = false;
+        IsCardPhase = false;
         Time.timeScale = previousTimeScale;
 
+        OnCardUIChanged?.Invoke();
+
         Debug.Log("=== CARD PHASE ENDED ===");
+
+        OnCardPhaseEnded?.Invoke();
     }
 
     void OnDisable()
     {
-        if (isCardPhase)
+        if (IsCardPhase)
         {
-            isCardPhase = false;
+            IsCardPhase = false;
             Time.timeScale = previousTimeScale;
+            OnCardUIChanged?.Invoke();
         }
     }
 }
