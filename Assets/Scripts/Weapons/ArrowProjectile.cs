@@ -1,13 +1,23 @@
 
+using System.Collections.Generic;
 using UnityEngine;
 
 public class ArrowProjectile : MonoBehaviour
 {
+    [Header("Projectile Stats")]
     public float speed = 12f;
     public float damage = 10f;
     public float lifetime = 3f;
 
+    // 0 means the arrow disappears after first hit.
+    public int pierceCount = 0;
+
     private Rigidbody2D rb;
+
+    private readonly HashSet<EnemyHealth> hitEnemies =
+        new HashSet<EnemyHealth>();
+
+    private int remainingPierces;
 
     void Awake()
     {
@@ -18,9 +28,12 @@ public class ArrowProjectile : MonoBehaviour
     {
         direction = direction.normalized;
 
-        float angle = Mathf.Atan2(
-            direction.y, direction.x
-        ) * Mathf.Rad2Deg;
+        remainingPierces = pierceCount;
+        hitEnemies.Clear();
+
+        float angle =
+            Mathf.Atan2(direction.y, direction.x)
+            * Mathf.Rad2Deg;
 
         transform.rotation =
             Quaternion.Euler(0f, 0f, angle);
@@ -33,12 +46,26 @@ public class ArrowProjectile : MonoBehaviour
     void OnTriggerEnter2D(Collider2D other)
     {
         EnemyHealth enemy =
-            other.GetComponent<EnemyHealth>();
+            other.GetComponentInParent<EnemyHealth>();
 
-        if (enemy == null) return;
+        if (enemy == null)
+            return;
+
+        // Prevent multiple hits on the same enemy.
+        if (hitEnemies.Contains(enemy))
+            return;
+
+        hitEnemies.Add(enemy);
 
         enemy.TakeDamage(damage);
 
-        Destroy(gameObject);
+        if (remainingPierces > 0)
+        {
+            remainingPierces--;
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
     }
 }

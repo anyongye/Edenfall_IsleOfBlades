@@ -3,6 +3,11 @@ using UnityEngine;
 
 public class CardEffectResolver : MonoBehaviour
 {
+    [Header("Starting Weapons")]
+    public bool startWithBow = true;
+    public bool startWithBlades = false;
+    public bool startWithStaff = false;
+
     private AutoBow bow;
     private OrbitBladeWeapon blades;
     private RuneStaffWeapon staff;
@@ -12,11 +17,82 @@ public class CardEffectResolver : MonoBehaviour
         bow = GetComponent<AutoBow>();
         blades = GetComponent<OrbitBladeWeapon>();
         staff = GetComponent<RuneStaffWeapon>();
+
+        if (bow != null)
+            bow.enabled = startWithBow;
+
+        if (blades != null)
+            blades.enabled = startWithBlades;
+
+        if (staff != null)
+            staff.enabled = startWithStaff;
     }
+
+    public bool HasWeapon(WeaponRequirement weapon)
+    {
+        switch (weapon)
+        {
+            case WeaponRequirement.None:
+                return true;
+
+            case WeaponRequirement.Bow:
+                return bow != null && bow.enabled;
+
+            case WeaponRequirement.Blades:
+                return blades != null && blades.enabled;
+
+            case WeaponRequirement.Staff:
+                return staff != null && staff.enabled;
+        }
+
+        return false;
+    }
+
+
+    public bool CanApply(CardData card)
+    {
+        if (card == null)
+            return false;
+
+        if (!HasWeapon(card.requiredWeapon))
+            return false;
+
+        switch (card.effectType)
+        {
+            case CardEffectType.EquipBow:
+                return bow != null;
+
+            case CardEffectType.EquipBlades:
+                return blades != null;
+
+            case CardEffectType.EquipStaff:
+                return staff != null;
+
+            case CardEffectType.BowPiercing:
+                return HasWeapon(WeaponRequirement.Bow);
+
+            case CardEffectType.DancingSteel:
+                return HasWeapon(WeaponRequirement.Blades);
+
+            case CardEffectType.AddLightningChain:
+                return HasWeapon(WeaponRequirement.Staff);
+
+            default:
+                return true;
+        }
+    }
+
 
     public void ApplyEffect(CardData card)
     {
-        if (card == null) return;
+        if (!CanApply(card))
+        {
+            Debug.LogWarning(
+                "Cannot use card: " +
+                (card != null ? card.cardName : "null")
+            );
+            return;
+        }
 
         float multiplier = 1f + card.effectValue;
 
@@ -55,9 +131,38 @@ public class CardEffectResolver : MonoBehaviour
                     staff.IncreaseRange(multiplier);
                 break;
 
+            case CardEffectType.EquipBow:
+                if (!bow.enabled)
+                    bow.enabled = true;
+                else
+                    bow.IncreaseDamage(1.2f);
+                break;
+
+            case CardEffectType.EquipBlades:
+                if (!blades.enabled)
+                    blades.enabled = true;
+                else
+                    blades.AddBlade();
+                break;
+
+            case CardEffectType.EquipStaff:
+                if (!staff.enabled)
+                    staff.enabled = true;
+                else
+                    staff.IncreaseDamage(1.2f);
+                break;
+
+            case CardEffectType.BowPiercing:
+                bow.AddPierce();
+                break;
+
+            case CardEffectType.DancingSteel:
+                blades.IncreaseRotationSpeed(1.25f);
+                blades.IncreaseDamage(1.15f);
+                break;
+
             case CardEffectType.AddLightningChain:
-                if (staff != null)
-                    staff.AddChain();
+                staff.AddChain();
                 break;
         }
 

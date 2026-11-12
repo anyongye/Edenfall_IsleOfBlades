@@ -89,6 +89,14 @@ public class CardManager : MonoBehaviour
             Debug.Log("Not enough energy!");
             return;
         }
+        if (effectResolver == null || !effectResolver.CanApply(card))
+        {
+            Debug.Log(
+                "Card requirements not met: " +
+                card.cardName
+            );
+            return;
+        }
 
         currentEnergy -= card.energyCost;
 

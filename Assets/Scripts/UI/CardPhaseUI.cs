@@ -81,12 +81,19 @@ public class CardPhaseUI : MonoBehaviour
                 handContainer
             );
 
+
+            bool requirementsMet =
+                cardManager.effectResolver != null &&
+                cardManager.effectResolver.CanApply(hand[i]);
+
             newCard.Setup(
                 hand[i],
                 i,
                 cardManager.currentEnergy,
+                requirementsMet,
                 OnCardClicked
             );
+
 
             activeCards.Add(newCard);
         }

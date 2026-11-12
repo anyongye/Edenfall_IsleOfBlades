@@ -16,20 +16,26 @@ public class CardView : MonoBehaviour
         CardData card,
         int cardIndex,
         int currentEnergy,
+        bool requirementsMet,
         Action<int> onCardClicked)
     {
         if (card == null) return;
 
         cardNameText.text = card.cardName;
+
         cardCostText.text =
             "Cost: " + card.energyCost;
+
         cardDescriptionText.text =
             card.description;
 
-        cardButton.onClick.RemoveAllListeners();
+        bool enoughEnergy =
+            currentEnergy >= card.energyCost;
 
         cardButton.interactable =
-            currentEnergy >= card.energyCost;
+            enoughEnergy && requirementsMet;
+
+        cardButton.onClick.RemoveAllListeners();
 
         int selectedIndex = cardIndex;
 

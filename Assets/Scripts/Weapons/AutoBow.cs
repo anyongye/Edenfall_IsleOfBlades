@@ -3,12 +3,14 @@ using UnityEngine;
 
 public class AutoBow : MonoBehaviour
 {
+    [Header("Projectile")]
     public GameObject arrowPrefab;
+    public float projectileDamage = 10f;
+    public int projectilePierce = 0;
 
+    [Header("Attack")]
     public float attackRange = 7f;
     public float attackInterval = 0.8f;
-
-    public float projectileDamage = 10f;
 
     private float attackTimer;
 
@@ -16,7 +18,8 @@ public class AutoBow : MonoBehaviour
     {
         attackTimer -= Time.deltaTime;
 
-        if (attackTimer > 0f) return;
+        if (attackTimer > 0f)
+            return;
 
         EnemyHealth target = FindNearestEnemy();
 
@@ -35,14 +38,19 @@ public class AutoBow : MonoBehaviour
             );
 
         EnemyHealth nearest = null;
-        float nearestDistance = attackRange;
+
+        float nearestDistance =
+            attackRange * attackRange;
 
         foreach (EnemyHealth enemy in enemies)
         {
-            float distance = Vector2.Distance(
-                transform.position,
-                enemy.transform.position
-            );
+            if (enemy == null)
+                continue;
+
+            float distance = (
+                enemy.transform.position -
+                transform.position
+            ).sqrMagnitude;
 
             if (distance < nearestDistance)
             {
@@ -56,11 +64,18 @@ public class AutoBow : MonoBehaviour
 
     void Shoot(EnemyHealth target)
     {
-        if (arrowPrefab == null) return;
+        if (arrowPrefab == null)
+        {
+            Debug.LogWarning(
+                "AutoBow: Arrow Prefab is missing!"
+            );
+            return;
+        }
 
-        Vector2 direction =
-            (target.transform.position -
-             transform.position).normalized;
+        Vector2 direction = (
+            target.transform.position -
+            transform.position
+        ).normalized;
 
         GameObject arrow = Instantiate(
             arrowPrefab,
@@ -74,10 +89,17 @@ public class AutoBow : MonoBehaviour
         if (projectile != null)
         {
             projectile.damage = projectileDamage;
+            projectile.pierceCount = projectilePierce;
             projectile.Initialize(direction);
         }
+        else
+        {
+            Debug.LogError(
+                "AutoBow: ArrowProjectile missing!"
+            );
+            Destroy(arrow);
+        }
     }
-
 
     public void IncreaseDamage(float multiplier)
     {
@@ -92,9 +114,11 @@ public class AutoBow : MonoBehaviour
     public void IncreaseAttackSpeed(float multiplier)
     {
         if (multiplier <= 0f) return;
-
         attackInterval /= multiplier;
     }
 
-
+    public void AddPierce()
+    {
+        projectilePierce++;
+    }
 }
