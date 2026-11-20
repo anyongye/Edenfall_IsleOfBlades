@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93946e22883986d4b9e3bc5ad927d48a, type: 3}
   m_Name: RuneStaff
   m_EditorClassIdentifier: Assembly-CSharp::CardData
-  cardName: Orbiting Blades
-  description: Equip Orbiting Blades. If already equipped, add one blade.
+  cardName: Rune Staff
+  description: Equip Rune Staff. If already equipped, increase staff damage by 20%.
   artwork: {fileID: 0}
   energyCost: 2
-  effectType: 4
+  effectType: 5
   effectValue: 0
   requiredWeapon: 0

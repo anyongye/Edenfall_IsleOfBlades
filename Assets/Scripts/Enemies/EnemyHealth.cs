@@ -12,12 +12,31 @@ public class EnemyHealth : MonoBehaviour
         currentHealth = maxHealth;
     }
 
+    public float GetCurrentHealth()
+    {
+        return currentHealth;
+    }
+
+    public float GetHealthRatio()
+    {
+        if (maxHealth <= 0f)
+            return 0f;
+
+        return currentHealth / maxHealth;
+    }
+
     public void TakeDamage(float damage)
     {
-        currentHealth -= damage;
+        if (currentHealth <= 0f)
+            return;
 
-        Debug.Log(gameObject.name +
-                  " HP: " + currentHealth);
+        currentHealth -= damage;
+        currentHealth = Mathf.Max(0f, currentHealth);
+
+        Debug.Log(
+            gameObject.name + " HP: " +
+            currentHealth
+        );
 
         if (currentHealth <= 0f)
         {
@@ -27,6 +46,8 @@ public class EnemyHealth : MonoBehaviour
 
     void Die()
     {
+        Debug.Log(gameObject.name + " defeated.");
+
         Destroy(gameObject);
     }
 }

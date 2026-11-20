@@ -405,6 +405,8 @@ MonoBehaviour:
   spawnHalfHeight: 9
   timeBeforeFirstWave: 2
   timeBetweenWaves: 2
+  bossPrefab: {fileID: 7704513968030535218, guid: 5d6ddb8b221593647b9d149adc9a75e7, type: 3}
+  bossSpawnPosition: {x: 0, y: 6}
 --- !u!4 &194309613
 Transform:
   m_ObjectHideFlags: 0
@@ -541,6 +543,143 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 50}
   m_SizeDelta: {x: 300, y: 65}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &491532395
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 491532398}
+  - component: {fileID: 491532397}
+  - component: {fileID: 491532396}
+  m_Layer: 5
+  m_Name: BossHPText
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &491532396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 491532395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: WARDEN OF EDEN - 300 / 300
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4278245375
+  m_fontColor: {r: 1, g: 0.84313726, b: 0, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 24
+  m_fontSizeBase: 24
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &491532397
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 491532395}
+  m_CullTransparentMesh: 1
+--- !u!224 &491532398
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 491532395}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1095159645}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 0}
+  m_AnchoredPosition: {x: 0, y: 40}
+  m_SizeDelta: {x: 550, y: 65}
+  m_Pivot: {x: 0.5, y: 0}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -1326,6 +1465,7 @@ GameObject:
   - component: {fileID: 1095159646}
   - component: {fileID: 1095159647}
   - component: {fileID: 1095159648}
+  - component: {fileID: 1095159649}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -1413,6 +1553,7 @@ RectTransform:
   - {fileID: 2011641154}
   - {fileID: 1953122261}
   - {fileID: 1948768257}
+  - {fileID: 491532398}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1469,6 +1610,19 @@ MonoBehaviour:
   cardPrefab: {fileID: 5738438090759114432, guid: 48b03dc6e23d35e499e86ae2dc1dceb1, type: 3}
   energyText: {fileID: 619036679}
   endPhaseButton: {fileID: 282705975}
+--- !u!114 &1095159649
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1095159641}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c2412b33ecc4654a8e2c720f671bb89, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossHealthUI
+  bossHPText: {fileID: 491532396}
 --- !u!1 &1099473644
 GameObject:
   m_ObjectHideFlags: 0
@@ -2245,9 +2399,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AutoBow
   arrowPrefab: {fileID: 6268203969235139479, guid: 5477581fa396c394fbbadac19d774844, type: 3}
+  projectileDamage: 10
+  projectilePierce: 0
   attackRange: 7
   attackInterval: 0.8
-  projectileDamage: 10
 --- !u!114 &1842834493
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2285,7 +2440,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1842834486}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 129cbed59d1594c45a4fe1090c89e718, type: 3}
   m_Name: 
@@ -2302,7 +2457,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1842834486}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f0b62d5c56b55bc449ee5f1ef4b2ac5b, type: 3}
   m_Name: 
@@ -2327,6 +2482,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf303442ed3e2e47ab7128bcfeff46e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CardEffectResolver
+  startWithBow: 1
+  startWithBlades: 0
+  startWithStaff: 0
 --- !u!1 &1902371679
 GameObject:
   m_ObjectHideFlags: 0
@@ -2865,13 +3023,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DeckManager
   startingDeck:
+  - {fileID: 11400000, guid: 007faa5a1d39d4348b82fb74c463c75b, type: 2}
+  - {fileID: 11400000, guid: e133e9abb0ee6c744966b8c9d76a3923, type: 2}
+  - {fileID: 11400000, guid: 8820f5d9bafe1584ba885d87e52a919c, type: 2}
   - {fileID: 11400000, guid: 6aaa267aa46c0334490561d4ac33f09d, type: 2}
   - {fileID: 11400000, guid: 6aaa267aa46c0334490561d4ac33f09d, type: 2}
   - {fileID: 11400000, guid: 8d1b3fb0aa588704595f242133a0518c, type: 2}
-  - {fileID: 11400000, guid: 8d1b3fb0aa588704595f242133a0518c, type: 2}
   - {fileID: 11400000, guid: 2763c07fd995fc048a78ca77669230f2, type: 2}
-  - {fileID: 11400000, guid: 2763c07fd995fc048a78ca77669230f2, type: 2}
-  - {fileID: 11400000, guid: 247c43be119e9a045ad6c79d1bd8d24f, type: 2}
+  - {fileID: 11400000, guid: 84ed69ece28bbfd4ab6d909c87e676d1, type: 2}
+  - {fileID: 11400000, guid: b62511392af60a64abea45e09fdd434d, type: 2}
   - {fileID: 11400000, guid: 247c43be119e9a045ad6c79d1bd8d24f, type: 2}
 --- !u!4 &2102779388
 Transform:

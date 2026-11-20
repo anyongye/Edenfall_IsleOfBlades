@@ -21,6 +21,15 @@ public class WaveManager : MonoBehaviour
     public float timeBeforeFirstWave = 2f;
     public float timeBetweenWaves = 2f;
 
+    [Header("Boss Settings")]
+    public GameObject bossPrefab;
+    public Vector2 bossSpawnPosition =
+        new Vector2(0f, 6f);
+
+    public bool IsBossFight { get; private set; }
+    public bool IsVictory { get; private set; }
+
+    private GameObject bossInstance;
     public int CurrentWave { get; private set; }
     public int RemainingEnemies { get; private set; }
 
@@ -77,20 +86,36 @@ public class WaveManager : MonoBehaviour
     }
 
 
+
     void Update()
     {
         if (gameFinished || playerHealth == null)
             return;
 
+        // Stop wave progression when the player dies.
         if (playerHealth.IsDead)
         {
             StopAllCoroutines();
+
             waveActive = false;
             gameFinished = true;
+
             Debug.Log("WaveManager: GAME OVER");
             return;
         }
 
+        // Monitor the final boss.
+        if (IsBossFight)
+        {
+            if (bossInstance == null)
+            {
+                CompleteBossFight();
+            }
+
+            return;
+        }
+
+        // Normal wave logic.
         if (!waveActive)
             return;
 
@@ -112,6 +137,7 @@ public class WaveManager : MonoBehaviour
     }
 
 
+
     void BeginNextWave()
     {
         if (gameFinished || playerHealth.IsDead)
@@ -119,9 +145,10 @@ public class WaveManager : MonoBehaviour
 
         if (CurrentWave >= enemiesPerWave.Length)
         {
-            BeginBossPlaceholder();
+            BeginBossFight();
             return;
         }
+
 
         CurrentWave++;
 
@@ -239,18 +266,45 @@ public class WaveManager : MonoBehaviour
         BeginNextWave();
     }
 
-    void BeginBossPlaceholder()
-    {
-        gameFinished = true;
 
-        Debug.Log(
-            "=== ALL WAVES CLEARED ==="
+    void BeginBossFight()
+    {
+        if (bossPrefab == null)
+        {
+            Debug.LogError(
+                "WaveManager: Boss Prefab missing!"
+            );
+            return;
+        }
+
+        IsBossFight = true;
+        waveActive = false;
+
+        bossInstance = Instantiate(
+            bossPrefab,
+            bossSpawnPosition,
+            Quaternion.identity
         );
 
         Debug.Log(
-            "Boss battle will be added later."
+            "=== BOSS FIGHT: WARDEN OF EDEN ==="
         );
     }
+
+    void CompleteBossFight()
+    {
+        if (gameFinished)
+            return;
+
+        gameFinished = true;
+        IsBossFight = false;
+        IsVictory = true;
+
+        Debug.Log(
+            "=== VICTORY! EDEN HAS BEEN SAVED ==="
+        );
+    }
+
 
     void OnDisable()
     {
