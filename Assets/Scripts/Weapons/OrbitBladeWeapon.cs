@@ -37,9 +37,13 @@ public class OrbitBladeWeapon : MonoBehaviour
 
     void Update()
     {
+        if (Time.timeScale == 0f)
+            return;
+
         currentAngle += rotationSpeed * Time.deltaTime;
         UpdateBladePositions();
     }
+
 
     void CreateBlades()
     {

@@ -16,6 +16,9 @@ public class AutoBow : MonoBehaviour
 
     void Update()
     {
+        if (Time.timeScale == 0f)
+            return;
+
         attackTimer -= Time.deltaTime;
 
         if (attackTimer > 0f)
