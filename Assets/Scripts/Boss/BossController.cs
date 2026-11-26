@@ -4,6 +4,8 @@ using UnityEngine;
 
 public class BossController : MonoBehaviour
 {
+    private Animator animator;
+
     public enum BossState
     {
         Chase,
@@ -57,6 +59,7 @@ public class BossController : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         health = GetComponent<EnemyHealth>();
         spriteRenderer = GetComponent<SpriteRenderer>();
+        animator = GetComponent<Animator>();
 
         if (spriteRenderer != null)
             normalColor = spriteRenderer.color;
@@ -164,7 +167,10 @@ public class BossController : MonoBehaviour
             initialMaxHealth * phaseTwoHealthRatio)
         {
             IsPhaseTwo = true;
-
+            if (animator != null)
+            {
+                animator.SetBool("IsEnraged", true);
+            }
             Debug.Log(
                 "=== WARDEN OF EDEN: PHASE 2 ==="
             );

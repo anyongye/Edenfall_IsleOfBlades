@@ -9,6 +9,9 @@ public class ArrowProjectile : MonoBehaviour
     public float damage = 10f;
     public float lifetime = 3f;
 
+    [Header("Visual")]
+    public float rotationOffset = 0f;
+
     // 0 means the arrow disappears after first hit.
     public int pierceCount = 0;
 
@@ -35,8 +38,11 @@ public class ArrowProjectile : MonoBehaviour
             Mathf.Atan2(direction.y, direction.x)
             * Mathf.Rad2Deg;
 
-        transform.rotation =
-            Quaternion.Euler(0f, 0f, angle);
+        transform.rotation = Quaternion.Euler(
+            0f,
+            0f,
+            angle + rotationOffset
+        );
 
         rb.linearVelocity = direction * speed;
 

@@ -6,6 +6,8 @@ public class WaveManager : MonoBehaviour
 {
     [Header("References")]
     public GameObject enemyPrefab;
+    [Header("Additional Enemy Prefabs")]
+    public GameObject[] additionalEnemyPrefabs;
     public CardManager cardManager;
     public PlayerHealth playerHealth;
 
@@ -228,11 +230,34 @@ public class WaveManager : MonoBehaviour
                 break;
         }
 
+
+        GameObject selectedPrefab = enemyPrefab;
+
+        if (additionalEnemyPrefabs != null &&
+            additionalEnemyPrefabs.Length > 0 &&
+            CurrentWave >= 2)
+        {
+            int choice = Random.Range(
+                0,
+                additionalEnemyPrefabs.Length + 1
+            );
+
+            if (choice > 0)
+            {
+                GameObject candidate =
+                    additionalEnemyPrefabs[choice - 1];
+
+                if (candidate != null)
+                    selectedPrefab = candidate;
+            }
+        }
+
         Instantiate(
-            enemyPrefab,
+            selectedPrefab,
             transform.position + (Vector3)offset,
             Quaternion.identity
         );
+
     }
 
     void CompleteWave()
