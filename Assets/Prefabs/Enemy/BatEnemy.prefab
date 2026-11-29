@@ -182,7 +182,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf8c821b3b4c174478489eb1f03c603b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyChase
-  moveSpeed: 3.5
+  moveSpeed: 3.6
 --- !u!114 &5702645759909943168
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -195,7 +195,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 69944215112f07b40832d5707de2cd80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  maxHealth: 20
+  maxHealth: 18
   hitEffectPrefab: {fileID: 4526348365915296409, guid: 614f7fe5d7ab8e44a8db2b518cdd5382, type: 3}
   deathEffectPrefab: {fileID: 0}
   hitEffectOffset: {x: 0, y: 0, z: 0}
@@ -212,7 +212,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc5bca894cf0df54dad0fb60463a325d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyContactDamage
-  contactDamage: 8
+  contactDamage: 7
 --- !u!95 &338815418959311192
 Animator:
   serializedVersion: 7

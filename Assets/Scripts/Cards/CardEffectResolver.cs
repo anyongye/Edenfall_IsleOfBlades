@@ -198,7 +198,12 @@ public class CardEffectResolver : MonoBehaviour
                 }
                 break;
         }
-
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlaySFX(
+                AudioManager.Instance.cardPlay
+            );
+        }
         Debug.Log("Applied card: " + card.cardName);
     }
 }

@@ -156,6 +156,12 @@ public class RuneStaffWeapon : MonoBehaviour
         if (lightningMaterial != null)
         {
             line.sharedMaterial = lightningMaterial;
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlaySFX(
+                    AudioManager.Instance.staffCast
+                );
+            }
         }
 
         for (int i = 0; i < points.Count; i++)

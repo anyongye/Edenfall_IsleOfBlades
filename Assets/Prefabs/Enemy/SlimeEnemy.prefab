@@ -182,7 +182,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf8c821b3b4c174478489eb1f03c603b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyChase
-  moveSpeed: 1.5
+  moveSpeed: 1.6
 --- !u!114 &5702645759909943168
 MonoBehaviour:
   m_ObjectHideFlags: 0

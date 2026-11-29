@@ -438,6 +438,53 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 38128627}
   m_CullTransparentMesh: 1
+--- !u!1 &44927702
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 44927704}
+  - component: {fileID: 44927703}
+  m_Layer: 0
+  m_Name: HitSparkPool
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &44927703
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 44927702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 871fa362f62473e41b0dac0ffca96cda, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameObjectPool
+  prefab: {fileID: 4526348365915296409, guid: 614f7fe5d7ab8e44a8db2b518cdd5382, type: 3}
+  initialSize: 20
+  maxRetained: 100
+--- !u!4 &44927704
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 44927702}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 138627167}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &57992378
 GameObject:
   m_ObjectHideFlags: 0
@@ -678,6 +725,52 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &138627165
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 138627167}
+  - component: {fileID: 138627166}
+  m_Layer: 0
+  m_Name: ObjectPools
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &138627166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 138627165}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 239f1ca866785404b9e4aa88a09a389e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VFXManager
+  hitSparkPool: {fileID: 44927703}
+--- !u!4 &138627167
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 138627165}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 44927704}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &153772267
 GameObject:
   m_ObjectHideFlags: 0
@@ -987,7 +1080,7 @@ MonoBehaviour:
   - {fileID: 4513809123530807282, guid: 68e119c3fee06044180763cec3f7664d, type: 3}
   cardManager: {fileID: 2102779386}
   playerHealth: {fileID: 1842834494}
-  enemiesPerWave: 01000000080000000c0000000f000000
+  enemiesPerWave: 0a0000000c0000000e0000000e000000
   spawnInterval: 0.6
   spawnHalfWidth: 9
   spawnHalfHeight: 9
@@ -1187,6 +1280,18 @@ MonoBehaviour:
       - m_Target: {fileID: 90038614}
         m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
         m_MethodName: RestartGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1135603025}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PlayUIClick
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1724,6 +1829,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1135603025}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PlayUIClick
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &434318968
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1985,6 +2102,18 @@ MonoBehaviour:
       - m_Target: {fileID: 90038614}
         m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
         m_MethodName: ReturnToMainMenu
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1135603025}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PlayUIClick
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2405,7 +2534,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 519420028}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c88f5cead0c0b2a4eb05b5900433f8d1, type: 3}
   m_Name: 
@@ -3118,6 +3247,18 @@ MonoBehaviour:
       - m_Target: {fileID: 90038614}
         m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
         m_MethodName: RestartGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1135603025}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PlayUIClick
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -19410,6 +19551,17 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &1135603025 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4455300524483621162, guid: 488ae7baa20362b4fa1c0529b9c8a06e, type: 3}
+  m_PrefabInstance: {fileID: 6474628841596585282}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f468047ce1e7ac4d9720ab7626b0f47, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
 --- !u!1 &1153458262
 GameObject:
   m_ObjectHideFlags: 0
@@ -20870,6 +21022,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1135603025}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PlayUIClick
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1708616425
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21628,7 +21792,6 @@ GameObject:
   - component: {fileID: 1842834487}
   - component: {fileID: 1842834490}
   - component: {fileID: 1842834491}
-  - component: {fileID: 1842834493}
   - component: {fileID: 1842834494}
   - component: {fileID: 1842834492}
   - component: {fileID: 1842834495}
@@ -21656,9 +21819,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   moveSpeed: 5
-  dashSpeed: 13
+  dashSpeed: 12
   dashDuration: 0.15
-  dashCooldown: 2
+  dashCooldown: 1.2
+  moveSpeedMultiplier: 1
+  effectiveMoveSpeed: 0
+  actualVelocity: 0
+  debugMovement: 1
 --- !u!212 &1842834488
 SpriteRenderer:
   serializedVersion: 2
@@ -21813,23 +21980,8 @@ MonoBehaviour:
   projectileDamage: 10
   projectilePierce: 0
   attackRange: 7
-  attackInterval: 0.8
---- !u!114 &1842834493
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1842834486}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c3bfaf16b0b37c04883fdcf222f9d9ce, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  moveSpeed: 5
-  dashSpeed: 13
-  dashDuration: 0.15
-  dashCooldown: 2
+  attackInterval: 0.7
+  arrowPool: {fileID: 0}
 --- !u!114 &1842834494
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21843,7 +21995,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
   maxHealth: 100
-  invincibilityDuration: 0.5
+  invincibilityDuration: 0.6
 --- !u!114 &1842834495
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21858,7 +22010,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OrbitBladeWeapon
   bladePrefab: {fileID: 1156053469524725159, guid: f855457ff0b7a3d40974bc66e90fcdef, type: 3}
   bladeCount: 2
-  orbitRadius: 1.5
+  orbitRadius: 1.6
   rotationSpeed: 180
   damage: 8
 --- !u!114 &1842834496
@@ -21874,7 +22026,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RuneStaffWeapon
   damage: 12
-  attackInterval: 1.5
+  attackInterval: 1.2
   attackRange: 6
   chainCount: 2
   chainRange: 3
@@ -22303,6 +22455,18 @@ MonoBehaviour:
       - m_Target: {fileID: 90038614}
         m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
         m_MethodName: ReturnToMainMenu
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1135603025}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PlayUIClick
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -23516,6 +23680,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1135603025}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PlayUIClick
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2140154019
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23554,6 +23730,63 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2140154016}
   m_CullTransparentMesh: 1
+--- !u!1001 &6474628841596585282
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1809988048836542462, guid: 488ae7baa20362b4fa1c0529b9c8a06e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 18.58819
+      objectReference: {fileID: 0}
+    - target: {fileID: 1809988048836542462, guid: 488ae7baa20362b4fa1c0529b9c8a06e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 8.00911
+      objectReference: {fileID: 0}
+    - target: {fileID: 1809988048836542462, guid: 488ae7baa20362b4fa1c0529b9c8a06e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1809988048836542462, guid: 488ae7baa20362b4fa1c0529b9c8a06e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1809988048836542462, guid: 488ae7baa20362b4fa1c0529b9c8a06e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1809988048836542462, guid: 488ae7baa20362b4fa1c0529b9c8a06e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1809988048836542462, guid: 488ae7baa20362b4fa1c0529b9c8a06e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1809988048836542462, guid: 488ae7baa20362b4fa1c0529b9c8a06e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1809988048836542462, guid: 488ae7baa20362b4fa1c0529b9c8a06e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1809988048836542462, guid: 488ae7baa20362b4fa1c0529b9c8a06e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7496228205578945331, guid: 488ae7baa20362b4fa1c0529b9c8a06e, type: 3}
+      propertyPath: m_Name
+      value: AudioSystem
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 488ae7baa20362b4fa1c0529b9c8a06e, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -23579,3 +23812,5 @@ SceneRoots:
   - {fileID: 538465765}
   - {fileID: 1021743174}
   - {fileID: 1813757252}
+  - {fileID: 138627167}
+  - {fileID: 6474628841596585282}

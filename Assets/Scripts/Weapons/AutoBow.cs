@@ -14,6 +14,9 @@ public class AutoBow : MonoBehaviour
 
     private float attackTimer;
 
+    [Header("Object Pool")]
+    public GameObjectPool arrowPool;
+
     void Update()
     {
         if (Time.timeScale == 0f)
@@ -80,11 +83,26 @@ public class AutoBow : MonoBehaviour
             transform.position
         ).normalized;
 
-        GameObject arrow = Instantiate(
-            arrowPrefab,
-            transform.position,
-            Quaternion.identity
-        );
+        GameObject arrow;
+
+        if (arrowPool != null)
+        {
+            arrow = arrowPool.Get(
+                transform.position,
+                Quaternion.identity
+            );
+        }
+        else
+        {
+            arrow = Instantiate(
+                arrowPrefab,
+                transform.position,
+                Quaternion.identity
+            );
+        }
+
+        if (arrow == null)
+            return;
 
         ArrowProjectile projectile =
             arrow.GetComponent<ArrowProjectile>();
@@ -94,6 +112,13 @@ public class AutoBow : MonoBehaviour
             projectile.damage = projectileDamage;
             projectile.pierceCount = projectilePierce;
             projectile.Initialize(direction);
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlaySFX(
+                    AudioManager.Instance.bowShoot,
+                    0.5f
+                );
+            }
         }
         else
         {

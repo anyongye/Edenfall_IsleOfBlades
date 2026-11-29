@@ -68,6 +68,12 @@ public class PlayerHealth : MonoBehaviour
             spriteRenderer.color = Color.red;
         }
 
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlaySFX(
+                AudioManager.Instance.playerHit
+            );
+        }
         if (currentHealth <= 0f)
         {
             Die();

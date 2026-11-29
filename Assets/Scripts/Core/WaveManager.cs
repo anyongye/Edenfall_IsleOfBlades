@@ -310,7 +310,12 @@ public class WaveManager : MonoBehaviour
             bossSpawnPosition,
             Quaternion.identity
         );
-
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayMusic(
+                AudioManager.Instance.bossMusic
+            );
+        }
         Debug.Log(
             "=== BOSS FIGHT: WARDEN OF EDEN ==="
         );

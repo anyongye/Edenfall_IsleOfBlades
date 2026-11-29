@@ -37,6 +37,9 @@ public class BossController : MonoBehaviour
     public float phaseTwoSpeedMultiplier = 1.35f;
     public float phaseTwoAttackMultiplier = 0.75f;
 
+    [Header("Visual Settings")]
+    public Color windupColor = Color.yellow;
+
     public BossState CurrentState { get; private set; }
     public bool IsPhaseTwo { get; private set; }
 
@@ -46,7 +49,8 @@ public class BossController : MonoBehaviour
     private EnemyHealth health;
     private SpriteRenderer spriteRenderer;
 
-    private Color normalColor;
+    private Color normalColor = Color.white;
+
     private float attackTimer;
     private float initialMaxHealth;
     private int attackIndex;
@@ -58,19 +62,28 @@ public class BossController : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         health = GetComponent<EnemyHealth>();
+
         Transform visual = transform.Find("BossVisual");
+
         if (visual != null)
         {
-            spriteRenderer = visual.GetComponent<SpriteRenderer>();
-            animator = visual.GetComponent<Animator>();
+            spriteRenderer =
+                visual.GetComponent<SpriteRenderer>();
+
+            animator =
+                visual.GetComponent<Animator>();
         }
 
         if (spriteRenderer != null)
-            normalColor = spriteRenderer.color;
+        {
+            normalColor = Color.white;
+            spriteRenderer.color = normalColor;
+        }
 
         if (health != null)
             initialMaxHealth = health.maxHealth;
 
+        IsPhaseTwo = false;
         CurrentState = BossState.Chase;
         attackTimer = attackInterval;
     }
@@ -103,9 +116,8 @@ public class BossController : MonoBehaviour
         if (playerHealth == null ||
             playerHealth.IsDead)
         {
-            if (rb != null)
-                rb.linearVelocity = Vector2.zero;
-
+            StopAllCoroutines();
+            ResetAttackState();
             return;
         }
 
@@ -163,27 +175,29 @@ public class BossController : MonoBehaviour
         if (IsPhaseTwo || health == null)
             return;
 
-        // EnemyHealth does not expose current HP,
-        // so Day 10 adds GetCurrentHealth().
         float currentHP = health.GetCurrentHealth();
 
         if (currentHP <=
             initialMaxHealth * phaseTwoHealthRatio)
         {
             IsPhaseTwo = true;
+
+            // Switch to enraged animation.
             if (animator != null)
             {
                 animator.SetBool("IsEnraged", true);
             }
+
             Debug.Log(
                 "=== WARDEN OF EDEN: PHASE 2 ==="
             );
 
+            // Preserve the original sprite colors.
+            // Do not interrupt the windup warning.
             if (spriteRenderer != null &&
                 CurrentState == BossState.Chase)
             {
-                spriteRenderer.color =
-                    new Color(0.6f, 0.1f, 0.7f);
+                spriteRenderer.color = normalColor;
             }
         }
     }
@@ -199,8 +213,11 @@ public class BossController : MonoBehaviour
 
         rb.linearVelocity = Vector2.zero;
 
+        // Temporary attack warning color.
         if (spriteRenderer != null)
-            spriteRenderer.color = Color.yellow;
+        {
+            spriteRenderer.color = windupColor;
+        }
 
         yield return new WaitForSeconds(
             windupDuration
@@ -209,12 +226,18 @@ public class BossController : MonoBehaviour
         if (playerHealth == null ||
             playerHealth.IsDead)
         {
-            CurrentState = BossState.Chase;
+            ResetAttackState();
             yield break;
         }
 
-        // Phase 1 alternates Dash and Fan Volley.
-        // Phase 2 adds Ring Burst.
+        // Restore original sprite colors after windup.
+        if (spriteRenderer != null)
+        {
+            spriteRenderer.color = normalColor;
+        }
+
+        // Phase 1: Dash and Fan Volley.
+        // Phase 2: Dash, Fan Volley and Ring Burst.
         int attackType;
 
         if (IsPhaseTwo)
@@ -245,25 +268,36 @@ public class BossController : MonoBehaviour
                 break;
         }
 
-        rb.linearVelocity = Vector2.zero;
+        ResetAttackState();
+
+        attackTimer = IsPhaseTwo
+            ? attackInterval * phaseTwoAttackMultiplier
+            : attackInterval;
+    }
+
+    void ResetAttackState()
+    {
         isDashing = false;
+
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector2.zero;
+        }
 
         if (spriteRenderer != null)
         {
-            spriteRenderer.color = IsPhaseTwo
-                ? new Color(0.6f, 0.1f, 0.7f)
-                : normalColor;
+            spriteRenderer.color = normalColor;
         }
 
-        CurrentState = BossState.Chase;
         if (animator != null)
         {
             animator.SetBool("IsAttacking", false);
         }
 
-        attackTimer = IsPhaseTwo
-            ? attackInterval * phaseTwoAttackMultiplier
-            : attackInterval;
+        if (CurrentState != BossState.Dead)
+        {
+            CurrentState = BossState.Chase;
+        }
     }
 
     IEnumerator DashAttack()
@@ -382,8 +416,6 @@ public class BossController : MonoBehaviour
     void OnDisable()
     {
         StopAllCoroutines();
-
-        if (rb != null)
-            rb.linearVelocity = Vector2.zero;
+        ResetAttackState();
     }
 }

@@ -2,6 +2,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+[DisallowMultipleComponent]
+[RequireComponent(typeof(Rigidbody2D))]
 public class ArrowProjectile : MonoBehaviour
 {
     [Header("Projectile Stats")]
@@ -16,23 +18,38 @@ public class ArrowProjectile : MonoBehaviour
     public int pierceCount = 0;
 
     private Rigidbody2D rb;
+    private PooledObject pooledObject;
 
     private readonly HashSet<EnemyHealth> hitEnemies =
         new HashSet<EnemyHealth>();
 
     private int remainingPierces;
+    private float lifetimeTimer;
+
+    private bool released = true;
 
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+        pooledObject = GetComponent<PooledObject>();
     }
 
     public void Initialize(Vector2 direction)
     {
-        direction = direction.normalized;
+        // Reset projectile state.
+        released = false;
+        lifetimeTimer = lifetime;
 
         remainingPierces = pierceCount;
         hitEnemies.Clear();
+
+        // Refresh pool reference if added at runtime.
+        if (pooledObject == null)
+        {
+            pooledObject = GetComponent<PooledObject>();
+        }
+
+        direction = direction.normalized;
 
         float angle =
             Mathf.Atan2(direction.y, direction.x)
@@ -44,13 +61,28 @@ public class ArrowProjectile : MonoBehaviour
             angle + rotationOffset
         );
 
+        rb.angularVelocity = 0f;
         rb.linearVelocity = direction * speed;
+    }
 
-        Destroy(gameObject, lifetime);
+    void Update()
+    {
+        if (released)
+            return;
+
+        lifetimeTimer -= Time.deltaTime;
+
+        if (lifetimeTimer <= 0f)
+        {
+            ReturnToPool();
+        }
     }
 
     void OnTriggerEnter2D(Collider2D other)
     {
+        if (released)
+            return;
+
         EnemyHealth enemy =
             other.GetComponentInParent<EnemyHealth>();
 
@@ -58,10 +90,8 @@ public class ArrowProjectile : MonoBehaviour
             return;
 
         // Prevent multiple hits on the same enemy.
-        if (hitEnemies.Contains(enemy))
+        if (!hitEnemies.Add(enemy))
             return;
-
-        hitEnemies.Add(enemy);
 
         enemy.TakeDamage(damage);
 
@@ -71,7 +101,47 @@ public class ArrowProjectile : MonoBehaviour
         }
         else
         {
+            ReturnToPool();
+        }
+    }
+
+    void ReturnToPool()
+    {
+        if (released)
+            return;
+
+        released = true;
+
+        // Reset physics state.
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector2.zero;
+            rb.angularVelocity = 0f;
+        }
+
+        hitEnemies.Clear();
+
+        // Return to pool or destroy if not pooled.
+        if (pooledObject != null)
+        {
+            pooledObject.Release();
+        }
+        else
+        {
             Destroy(gameObject);
         }
+    }
+
+    void OnDisable()
+    {
+        released = true;
+
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector2.zero;
+            rb.angularVelocity = 0f;
+        }
+
+        hitEnemies.Clear();
     }
 }

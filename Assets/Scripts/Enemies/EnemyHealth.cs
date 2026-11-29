@@ -52,30 +52,44 @@ public class EnemyHealth : MonoBehaviour
         );
 
         PlayHitEffect();
-
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayEnemyHit();
+        }
         if (currentHealth <= 0f)
         {
             Die();
         }
     }
 
+
     void PlayHitEffect()
     {
-        if (hitEffectPrefab == null)
-            return;
-
         if (Time.time - lastHitEffectTime
             < hitEffectInterval)
             return;
 
         lastHitEffectTime = Time.time;
 
-        Instantiate(
-            hitEffectPrefab,
-            transform.position + hitEffectOffset,
-            Quaternion.identity
-        );
+        Vector3 position =
+            transform.position + hitEffectOffset;
+
+        if (VFXManager.Instance != null &&
+            VFXManager.Instance.PlayHitSpark(position))
+        {
+            return;
+        }
+        // Fallback when the pool is unavailable.
+        if (hitEffectPrefab != null)
+        {
+            Instantiate(
+                hitEffectPrefab,
+                position,
+                Quaternion.identity
+            );
+        }
     }
+
 
     void Die()
     {

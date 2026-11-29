@@ -213,7 +213,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc5bca894cf0df54dad0fb60463a325d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyContactDamage
-  contactDamage: 15
+  contactDamage: 18
 --- !u!95 &8705131428260069359
 Animator:
   serializedVersion: 7
