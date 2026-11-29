@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: OrbitingBlades
   m_EditorClassIdentifier: Assembly-CSharp::CardData
   cardName: Orbiting Blades
-  description: Equip Orbiting Blades. If already equipped, add one blade.
-  artwork: {fileID: 0}
+  description: 'Equip Blades. If owned: +1 Blade.'
+  artwork: {fileID: 21300000, guid: ee2cab7031bfee943981f770b46c3649, type: 3}
   energyCost: 2
   effectType: 4
   effectValue: 0

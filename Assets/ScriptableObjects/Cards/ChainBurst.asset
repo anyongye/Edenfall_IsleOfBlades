@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: ChainBurst
   m_EditorClassIdentifier: Assembly-CSharp::CardData
   cardName: Chain Burst
-  description: Rune Staff lightning chains to one additional enemy.
-  artwork: {fileID: 0}
+  description: Requires Staff. Lightning chains to +1 enemy.
+  artwork: {fileID: 192454500139917738, guid: 0a574ab44fbd89c44bbf263d9261095d, type: 3}
   energyCost: 2
   effectType: 8
   effectValue: 1

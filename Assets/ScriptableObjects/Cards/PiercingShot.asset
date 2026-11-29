@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: PiercingShot
   m_EditorClassIdentifier: Assembly-CSharp::CardData
   cardName: Piercing Shot
-  description: Blessed Bow arrows pierce one additional enemy.
-  artwork: {fileID: 0}
+  description: Requires Bow. Arrows pierce +1 enemy.
+  artwork: {fileID: 21300000, guid: 93e0c88833cc94242ae2747023a8daed, type: 3}
   energyCost: 2
   effectType: 6
   effectValue: 1

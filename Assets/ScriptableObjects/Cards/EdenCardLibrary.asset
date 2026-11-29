@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 824d4bb8e09f60d40b730e7da569f600, type: 3}
+  m_Name: EdenCardLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::CardLibrary
+  allCards:
+  - {fileID: 11400000, guid: 007faa5a1d39d4348b82fb74c463c75b, type: 2}
+  - {fileID: 11400000, guid: e133e9abb0ee6c744966b8c9d76a3923, type: 2}
+  - {fileID: 11400000, guid: 8820f5d9bafe1584ba885d87e52a919c, type: 2}
+  - {fileID: 11400000, guid: 6aaa267aa46c0334490561d4ac33f09d, type: 2}
+  - {fileID: 11400000, guid: 8d1b3fb0aa588704595f242133a0518c, type: 2}
+  - {fileID: 11400000, guid: 2763c07fd995fc048a78ca77669230f2, type: 2}
+  - {fileID: 11400000, guid: 84ed69ece28bbfd4ab6d909c87e676d1, type: 2}
+  - {fileID: 11400000, guid: 247c43be119e9a045ad6c79d1bd8d24f, type: 2}
+  - {fileID: 11400000, guid: b62511392af60a64abea45e09fdd434d, type: 2}
+  - {fileID: 11400000, guid: da39a84d02eda52478d52cf74f871818, type: 2}
+  - {fileID: 11400000, guid: abaafd9fec83b414288e663ebda9d7c5, type: 2}
+  defaultDeck:
+  - {fileID: 11400000, guid: 007faa5a1d39d4348b82fb74c463c75b, type: 2}
+  - {fileID: 11400000, guid: e133e9abb0ee6c744966b8c9d76a3923, type: 2}
+  - {fileID: 11400000, guid: 8820f5d9bafe1584ba885d87e52a919c, type: 2}
+  - {fileID: 11400000, guid: 6aaa267aa46c0334490561d4ac33f09d, type: 2}
+  - {fileID: 11400000, guid: 6aaa267aa46c0334490561d4ac33f09d, type: 2}
+  - {fileID: 11400000, guid: 8d1b3fb0aa588704595f242133a0518c, type: 2}
+  - {fileID: 11400000, guid: 2763c07fd995fc048a78ca77669230f2, type: 2}
+  - {fileID: 11400000, guid: 84ed69ece28bbfd4ab6d909c87e676d1, type: 2}

@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: TemperedEdge
   m_EditorClassIdentifier: Assembly-CSharp::CardData
   cardName: Tempered Edge
-  description: Increase all weapon damage by 15%.
-  artwork: {fileID: 0}
+  description: All Weapon Damage +15%.
+  artwork: {fileID: 21300000, guid: 2dd58e8a59b926343b4cc994ec33712e, type: 3}
   energyCost: 1
   effectType: 0
   effectValue: 0.15
+  requiredWeapon: 0

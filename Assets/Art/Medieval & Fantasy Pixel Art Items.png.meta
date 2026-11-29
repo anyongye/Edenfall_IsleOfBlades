@@ -1,0 +1,1982 @@
+fileFormatVersion: 2
+guid: 83a16967dbabe5e4fb912df03c70e505
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1635743989748754382
+    second: Medieval & Fantasy Pixel Art Items_0
+  - first:
+      213: 6725067024979556994
+    second: Medieval & Fantasy Pixel Art Items_1
+  - first:
+      213: 5619414631250889985
+    second: Medieval & Fantasy Pixel Art Items_2
+  - first:
+      213: 9186351905717094867
+    second: Medieval & Fantasy Pixel Art Items_3
+  - first:
+      213: 3751134592020558576
+    second: Medieval & Fantasy Pixel Art Items_4
+  - first:
+      213: -3206691894243836798
+    second: Medieval & Fantasy Pixel Art Items_5
+  - first:
+      213: -4743527783405368086
+    second: Medieval & Fantasy Pixel Art Items_6
+  - first:
+      213: 4757175774147351946
+    second: Medieval & Fantasy Pixel Art Items_7
+  - first:
+      213: -622378449801952324
+    second: Medieval & Fantasy Pixel Art Items_8
+  - first:
+      213: -5557946716175214104
+    second: Medieval & Fantasy Pixel Art Items_9
+  - first:
+      213: 9058751049526792871
+    second: Medieval & Fantasy Pixel Art Items_10
+  - first:
+      213: -6636281833206577851
+    second: Medieval & Fantasy Pixel Art Items_11
+  - first:
+      213: 1058993397533222495
+    second: Medieval & Fantasy Pixel Art Items_12
+  - first:
+      213: -8746095769934873913
+    second: Medieval & Fantasy Pixel Art Items_13
+  - first:
+      213: 1912639358842736062
+    second: Medieval & Fantasy Pixel Art Items_14
+  - first:
+      213: 1045902131912856062
+    second: Medieval & Fantasy Pixel Art Items_15
+  - first:
+      213: 2032173058789057965
+    second: Medieval & Fantasy Pixel Art Items_16
+  - first:
+      213: 7087249507364758953
+    second: Medieval & Fantasy Pixel Art Items_17
+  - first:
+      213: -1603890587670147758
+    second: Medieval & Fantasy Pixel Art Items_18
+  - first:
+      213: -3195023194973972063
+    second: Medieval & Fantasy Pixel Art Items_19
+  - first:
+      213: -9117170715117232217
+    second: Medieval & Fantasy Pixel Art Items_20
+  - first:
+      213: 3910050644860599753
+    second: Medieval & Fantasy Pixel Art Items_21
+  - first:
+      213: -7646369100479141940
+    second: Medieval & Fantasy Pixel Art Items_22
+  - first:
+      213: -762846492465542463
+    second: Medieval & Fantasy Pixel Art Items_23
+  - first:
+      213: -4268175393483062259
+    second: Medieval & Fantasy Pixel Art Items_24
+  - first:
+      213: -3368530640011066292
+    second: Medieval & Fantasy Pixel Art Items_25
+  - first:
+      213: 6101980015852899026
+    second: Medieval & Fantasy Pixel Art Items_26
+  - first:
+      213: 4725022717963992251
+    second: Medieval & Fantasy Pixel Art Items_27
+  - first:
+      213: -3474219375732601639
+    second: Medieval & Fantasy Pixel Art Items_28
+  - first:
+      213: 684742248137133144
+    second: Medieval & Fantasy Pixel Art Items_29
+  - first:
+      213: -1259329635336446054
+    second: Medieval & Fantasy Pixel Art Items_30
+  - first:
+      213: -571464114906218690
+    second: Medieval & Fantasy Pixel Art Items_31
+  - first:
+      213: 7125580452961478011
+    second: Medieval & Fantasy Pixel Art Items_32
+  - first:
+      213: 1010174985084768049
+    second: Medieval & Fantasy Pixel Art Items_33
+  - first:
+      213: -2792528868014685197
+    second: Medieval & Fantasy Pixel Art Items_34
+  - first:
+      213: -7880003482384166233
+    second: Medieval & Fantasy Pixel Art Items_35
+  - first:
+      213: -3982829887431315008
+    second: Medieval & Fantasy Pixel Art Items_36
+  - first:
+      213: 7886169294314219605
+    second: Medieval & Fantasy Pixel Art Items_37
+  - first:
+      213: 1935732987168105874
+    second: Medieval & Fantasy Pixel Art Items_38
+  - first:
+      213: -7584782452670249879
+    second: Medieval & Fantasy Pixel Art Items_39
+  - first:
+      213: 3458298082556494233
+    second: Medieval & Fantasy Pixel Art Items_40
+  - first:
+      213: -5288204320233208867
+    second: Medieval & Fantasy Pixel Art Items_41
+  - first:
+      213: 1064344961589771842
+    second: Medieval & Fantasy Pixel Art Items_42
+  - first:
+      213: -5523065358713768599
+    second: Medieval & Fantasy Pixel Art Items_43
+  - first:
+      213: 7663954749307576462
+    second: Medieval & Fantasy Pixel Art Items_44
+  - first:
+      213: -5346361359325924146
+    second: Medieval & Fantasy Pixel Art Items_45
+  - first:
+      213: 8762892621950571346
+    second: Medieval & Fantasy Pixel Art Items_46
+  - first:
+      213: -1672535749237030951
+    second: Medieval & Fantasy Pixel Art Items_47
+  - first:
+      213: 3046748712327083695
+    second: Medieval & Fantasy Pixel Art Items_48
+  - first:
+      213: -3286817411447438690
+    second: Medieval & Fantasy Pixel Art Items_49
+  - first:
+      213: 2917499708770311894
+    second: Medieval & Fantasy Pixel Art Items_50
+  - first:
+      213: 3502052641004566948
+    second: Medieval & Fantasy Pixel Art Items_51
+  - first:
+      213: 4824389778198523819
+    second: Medieval & Fantasy Pixel Art Items_52
+  - first:
+      213: -7451380664085442875
+    second: Medieval & Fantasy Pixel Art Items_53
+  - first:
+      213: 2789661024503412245
+    second: Medieval & Fantasy Pixel Art Items_54
+  - first:
+      213: 5074320144522243420
+    second: Medieval & Fantasy Pixel Art Items_55
+  - first:
+      213: -3990593239173878388
+    second: Medieval & Fantasy Pixel Art Items_56
+  - first:
+      213: -1863795875525927119
+    second: Medieval & Fantasy Pixel Art Items_57
+  - first:
+      213: -8829764690951733014
+    second: Medieval & Fantasy Pixel Art Items_58
+  - first:
+      213: 8964304968557359937
+    second: Medieval & Fantasy Pixel Art Items_59
+  - first:
+      213: 7376786709722663056
+    second: Medieval & Fantasy Pixel Art Items_60
+  - first:
+      213: 3302542021941042821
+    second: Medieval & Fantasy Pixel Art Items_61
+  - first:
+      213: 6292377983943441827
+    second: Medieval & Fantasy Pixel Art Items_62
+  - first:
+      213: -6267292516742980797
+    second: Medieval & Fantasy Pixel Art Items_63
+  - first:
+      213: 4751605848347862045
+    second: Medieval & Fantasy Pixel Art Items_64
+  - first:
+      213: 7443097859021926631
+    second: Medieval & Fantasy Pixel Art Items_65
+  - first:
+      213: -5204487465970953007
+    second: Medieval & Fantasy Pixel Art Items_66
+  - first:
+      213: 150178276115993048
+    second: Medieval & Fantasy Pixel Art Items_67
+  - first:
+      213: -7097036764595638793
+    second: Medieval & Fantasy Pixel Art Items_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2389b83028bac49e0800000000000000
+      internalID: -1635743989748754382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a799a04dc345d50800000000000000
+      internalID: 6725067024979556994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d875d85db2cfd40800000000000000
+      internalID: 5619414631250889985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9000a036a7c7f70800000000000000
+      internalID: 9186351905717094867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2b01e7905be0430800000000000000
+      internalID: 3751134592020558576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28cb87346ba8f73d0800000000000000
+      internalID: -3206691894243836798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec4deffc9a9b2eb0800000000000000
+      internalID: -4743527783405368086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8595287922e40240800000000000000
+      internalID: 4757175774147351946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb342bfe81edc57f0800000000000000
+      internalID: -622378449801952324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_9
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9d3dda8e43ed2b0800000000000000
+      internalID: -5557946716175214104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_10
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2ddbf851627bd70800000000000000
+      internalID: 9058751049526792871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545085e45d037e3a0800000000000000
+      internalID: -6636281833206577851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_12
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56a37f52ec42be00800000000000000
+      internalID: 1058993397533222495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca3c7d6c30af9680800000000000000
+      internalID: -8746095769934873913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_14
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd804ffc5f0b8a10800000000000000
+      internalID: 1912639358842736062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_15
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef15d72927ac38e00800000000000000
+      internalID: 1045902131912856062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_16
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5ad3b41aab33c10800000000000000
+      internalID: 2032173058789057965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_17
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5e90980e7fa5260800000000000000
+      internalID: 7087249507364758953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_18
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d045f1206ddb9e0800000000000000
+      internalID: -1603890587670147758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_19
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a95176055ff8a3d0800000000000000
+      internalID: -3195023194973972063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_20
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afd7d81a8d497180800000000000000
+      internalID: -9117170715117232217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_21
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cdf3bc585a434630800000000000000
+      internalID: 3910050644860599753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7ea68b0d3a2e590800000000000000
+      internalID: -7646369100479141940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_23
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca40762823d965f0800000000000000
+      internalID: -762846492465542463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_24
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d040168e71564c4c0800000000000000
+      internalID: -4268175393483062259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_25
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c440f1bea339041d0800000000000000
+      internalID: -3368530640011066292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_26
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dac177ae769ea450800000000000000
+      internalID: 6101980015852899026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_27
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbcf4e3b027a29140800000000000000
+      internalID: 4725022717963992251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_28
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dccdad82e719cfc0800000000000000
+      internalID: -3474219375732601639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_29
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c8aee5271b08900800000000000000
+      internalID: 684742248137133144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_30
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f16ae6e56f58ee0800000000000000
+      internalID: -1259329635336446054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_31
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fb12d4a60c118f0800000000000000
+      internalID: -571464114906218690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_32
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b756c354ba523e260800000000000000
+      internalID: 7125580452961478011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f86fafbccd40e00800000000000000
+      internalID: 1010174985084768049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_34
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f306fc3ac1fe39d0800000000000000
+      internalID: -2792528868014685197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_35
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a296a3359a94a290800000000000000
+      internalID: -7880003482384166233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_36
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1f8deb1552ab8c0800000000000000
+      internalID: -3982829887431315008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_37
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5582132c03d417d60800000000000000
+      internalID: 7886169294314219605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_38
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295292855ea1dda10800000000000000
+      internalID: 1935732987168105874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_39
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96449f19b807db690800000000000000
+      internalID: -7584782452670249879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_40
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991c13288c75eff20800000000000000
+      internalID: 3458298082556494233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_41
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd340d850368c96b0800000000000000
+      internalID: -5288204320233208867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_42
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ef80a7a1055ce00800000000000000
+      internalID: 1064344961589771842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_43
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 965b99691512a53b0800000000000000
+      internalID: -5523065358713768599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8065273d36db5a60800000000000000
+      internalID: 7663954749307576462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_45
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4f0808ba8edc5b0800000000000000
+      internalID: -5346361359325924146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_46
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2535140796c0c9970800000000000000
+      internalID: 8762892621950571346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_47
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfb598f895f9c8e0800000000000000
+      internalID: -1672535749237030951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_48
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6722ebfc9384a20800000000000000
+      internalID: 3046748712327083695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_49
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e924b158af0e262d0800000000000000
+      internalID: -3286817411447438690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_50
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de5f8d078a0d7820800000000000000
+      internalID: 2917499708770311894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_51
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9bbc3825ac99030800000000000000
+      internalID: 3502052641004566948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_52
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf6c8b41fca3f240800000000000000
+      internalID: 4824389778198523819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_53
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce09fed3c0679890800000000000000
+      internalID: -7451380664085442875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_54
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5163749ebedd6b620800000000000000
+      internalID: 2789661024503412245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d6bda594b9b6640800000000000000
+      internalID: 5074320144522243420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_56
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d27ff87909e98c0800000000000000
+      internalID: -3990593239173878388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_57
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f5079a6877226e0800000000000000
+      internalID: -1863795875525927119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_58
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae00981bbcf567580800000000000000
+      internalID: -8829764690951733014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_59
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143712dbfdb976c70800000000000000
+      internalID: 8964304968557359937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_60
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09887d8bd6c9f5660800000000000000
+      internalID: 7376786709722663056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_61
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e9899a87cf4dd20800000000000000
+      internalID: 3302542021941042821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_62
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3adff6d1074035750800000000000000
+      internalID: 6292377983943441827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_63
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b121c59aa1609a0800000000000000
+      internalID: -6267292516742980797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_64
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14617f085811f140800000000000000
+      internalID: 4751605848347862045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_65
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0f87b41123b4760800000000000000
+      internalID: 7443097859021926631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d414d86932f5c7b0800000000000000
+      internalID: -5204487465970953007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_67
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1dfd0b85a851200800000000000000
+      internalID: 150178276115993048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_68
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fda3601aa2428d90800000000000000
+      internalID: -7097036764595638793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_69
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cdc2a91133a7fc4380adc936bba2802
+      internalID: 941817144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_70
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb28b8603530686408a42efa4a374788
+      internalID: -1497295192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval & Fantasy Pixel Art Items_71
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2c7a3a2999db154382e71e1f7087875
+      internalID: 820261887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b421764526556e944925dfbdfc2f3e5d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Medieval & Fantasy Pixel Art Items_0: -1635743989748754382
+      Medieval & Fantasy Pixel Art Items_1: 6725067024979556994
+      Medieval & Fantasy Pixel Art Items_10: 9058751049526792871
+      Medieval & Fantasy Pixel Art Items_11: -6636281833206577851
+      Medieval & Fantasy Pixel Art Items_12: 1058993397533222495
+      Medieval & Fantasy Pixel Art Items_13: -8746095769934873913
+      Medieval & Fantasy Pixel Art Items_14: 1912639358842736062
+      Medieval & Fantasy Pixel Art Items_15: 1045902131912856062
+      Medieval & Fantasy Pixel Art Items_16: 2032173058789057965
+      Medieval & Fantasy Pixel Art Items_17: 7087249507364758953
+      Medieval & Fantasy Pixel Art Items_18: -1603890587670147758
+      Medieval & Fantasy Pixel Art Items_19: -3195023194973972063
+      Medieval & Fantasy Pixel Art Items_2: 5619414631250889985
+      Medieval & Fantasy Pixel Art Items_20: -9117170715117232217
+      Medieval & Fantasy Pixel Art Items_21: 3910050644860599753
+      Medieval & Fantasy Pixel Art Items_22: -7646369100479141940
+      Medieval & Fantasy Pixel Art Items_23: -762846492465542463
+      Medieval & Fantasy Pixel Art Items_24: -4268175393483062259
+      Medieval & Fantasy Pixel Art Items_25: -3368530640011066292
+      Medieval & Fantasy Pixel Art Items_26: 6101980015852899026
+      Medieval & Fantasy Pixel Art Items_27: 4725022717963992251
+      Medieval & Fantasy Pixel Art Items_28: -3474219375732601639
+      Medieval & Fantasy Pixel Art Items_29: 684742248137133144
+      Medieval & Fantasy Pixel Art Items_3: 9186351905717094867
+      Medieval & Fantasy Pixel Art Items_30: -1259329635336446054
+      Medieval & Fantasy Pixel Art Items_31: -571464114906218690
+      Medieval & Fantasy Pixel Art Items_32: 7125580452961478011
+      Medieval & Fantasy Pixel Art Items_33: 1010174985084768049
+      Medieval & Fantasy Pixel Art Items_34: -2792528868014685197
+      Medieval & Fantasy Pixel Art Items_35: -7880003482384166233
+      Medieval & Fantasy Pixel Art Items_36: -3982829887431315008
+      Medieval & Fantasy Pixel Art Items_37: 7886169294314219605
+      Medieval & Fantasy Pixel Art Items_38: 1935732987168105874
+      Medieval & Fantasy Pixel Art Items_39: -7584782452670249879
+      Medieval & Fantasy Pixel Art Items_4: 3751134592020558576
+      Medieval & Fantasy Pixel Art Items_40: 3458298082556494233
+      Medieval & Fantasy Pixel Art Items_41: -5288204320233208867
+      Medieval & Fantasy Pixel Art Items_42: 1064344961589771842
+      Medieval & Fantasy Pixel Art Items_43: -5523065358713768599
+      Medieval & Fantasy Pixel Art Items_44: 7663954749307576462
+      Medieval & Fantasy Pixel Art Items_45: -5346361359325924146
+      Medieval & Fantasy Pixel Art Items_46: 8762892621950571346
+      Medieval & Fantasy Pixel Art Items_47: -1672535749237030951
+      Medieval & Fantasy Pixel Art Items_48: 3046748712327083695
+      Medieval & Fantasy Pixel Art Items_49: -3286817411447438690
+      Medieval & Fantasy Pixel Art Items_5: -3206691894243836798
+      Medieval & Fantasy Pixel Art Items_50: 2917499708770311894
+      Medieval & Fantasy Pixel Art Items_51: 3502052641004566948
+      Medieval & Fantasy Pixel Art Items_52: 4824389778198523819
+      Medieval & Fantasy Pixel Art Items_53: -7451380664085442875
+      Medieval & Fantasy Pixel Art Items_54: 2789661024503412245
+      Medieval & Fantasy Pixel Art Items_55: 5074320144522243420
+      Medieval & Fantasy Pixel Art Items_56: -3990593239173878388
+      Medieval & Fantasy Pixel Art Items_57: -1863795875525927119
+      Medieval & Fantasy Pixel Art Items_58: -8829764690951733014
+      Medieval & Fantasy Pixel Art Items_59: 8964304968557359937
+      Medieval & Fantasy Pixel Art Items_6: -4743527783405368086
+      Medieval & Fantasy Pixel Art Items_60: 7376786709722663056
+      Medieval & Fantasy Pixel Art Items_61: 3302542021941042821
+      Medieval & Fantasy Pixel Art Items_62: 6292377983943441827
+      Medieval & Fantasy Pixel Art Items_63: -6267292516742980797
+      Medieval & Fantasy Pixel Art Items_64: 4751605848347862045
+      Medieval & Fantasy Pixel Art Items_65: 7443097859021926631
+      Medieval & Fantasy Pixel Art Items_66: -5204487465970953007
+      Medieval & Fantasy Pixel Art Items_67: 150178276115993048
+      Medieval & Fantasy Pixel Art Items_68: -7097036764595638793
+      Medieval & Fantasy Pixel Art Items_69: 941817144
+      Medieval & Fantasy Pixel Art Items_7: 4757175774147351946
+      Medieval & Fantasy Pixel Art Items_70: -1497295192
+      Medieval & Fantasy Pixel Art Items_71: 820261887
+      Medieval & Fantasy Pixel Art Items_8: -622378449801952324
+      Medieval & Fantasy Pixel Art Items_9: -5557946716175214104
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

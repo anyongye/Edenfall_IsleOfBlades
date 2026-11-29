@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: RuneStaff
   m_EditorClassIdentifier: Assembly-CSharp::CardData
   cardName: Rune Staff
-  description: Equip Rune Staff. If already equipped, increase staff damage by 20%.
-  artwork: {fileID: 0}
+  description: 'Equip Staff. If owned: Staff Damage +20%.'
+  artwork: {fileID: 1935732987168105874, guid: 83a16967dbabe5e4fb912df03c70e505, type: 3}
   energyCost: 2
   effectType: 5
   effectValue: 0

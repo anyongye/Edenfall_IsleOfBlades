@@ -7,6 +7,9 @@ public class DeckManager : MonoBehaviour
     [Header("Starting Deck")]
     public List<CardData> startingDeck = new List<CardData>();
 
+    [Header("Custom Deck")]
+    public CardLibrary cardLibrary;
+
     private List<CardData> drawPile = new List<CardData>();
     private List<CardData> hand = new List<CardData>();
     private List<CardData> discardPile = new List<CardData>();
@@ -20,6 +23,24 @@ public class DeckManager : MonoBehaviour
 
     public void InitializeDeck()
     {
+
+        if (cardLibrary != null)
+        {
+            List<CardData> customDeck =
+                DeckSaveSystem.LoadDeck(cardLibrary);
+
+            if (cardLibrary.IsValidDeck(customDeck))
+            {
+                startingDeck = customDeck;
+
+                Debug.Log(
+                    "Loaded custom deck: " +
+                    startingDeck.Count + " cards"
+                );
+            }
+        }
+
+
         drawPile.Clear();
         hand.Clear();
         discardPile.Clear();

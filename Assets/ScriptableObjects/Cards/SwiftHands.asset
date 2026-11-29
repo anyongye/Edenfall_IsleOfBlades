@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: SwiftHands
   m_EditorClassIdentifier: Assembly-CSharp::CardData
   cardName: Swift Hands
-  description: Increase all weapon attack speed by 20%.
-  artwork: {fileID: 0}
+  description: All Attack Speed +20%.
+  artwork: {fileID: 6725067024979556994, guid: 83a16967dbabe5e4fb912df03c70e505, type: 3}
   energyCost: 1
   effectType: 1
   effectValue: 0.2
+  requiredWeapon: 0

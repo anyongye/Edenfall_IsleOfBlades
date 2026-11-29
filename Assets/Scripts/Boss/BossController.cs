@@ -58,8 +58,12 @@ public class BossController : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         health = GetComponent<EnemyHealth>();
-        spriteRenderer = GetComponent<SpriteRenderer>();
-        animator = GetComponent<Animator>();
+        Transform visual = transform.Find("BossVisual");
+        if (visual != null)
+        {
+            spriteRenderer = visual.GetComponent<SpriteRenderer>();
+            animator = visual.GetComponent<Animator>();
+        }
 
         if (spriteRenderer != null)
             normalColor = spriteRenderer.color;
@@ -188,6 +192,11 @@ public class BossController : MonoBehaviour
     {
         CurrentState = BossState.Windup;
 
+        if (animator != null)
+        {
+            animator.SetBool("IsAttacking", true);
+        }
+
         rb.linearVelocity = Vector2.zero;
 
         if (spriteRenderer != null)
@@ -247,6 +256,10 @@ public class BossController : MonoBehaviour
         }
 
         CurrentState = BossState.Chase;
+        if (animator != null)
+        {
+            animator.SetBool("IsAttacking", false);
+        }
 
         attackTimer = IsPhaseTwo
             ? attackInterval * phaseTwoAttackMultiplier

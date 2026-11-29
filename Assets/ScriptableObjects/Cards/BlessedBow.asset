@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: BlessedBow
   m_EditorClassIdentifier: Assembly-CSharp::CardData
   cardName: Blessed Bow
-  description: Equip Blessed Bow. If already equipped, increase bow damage by 20%.
-  artwork: {fileID: 0}
+  description: 'Equip Bow. If owned: Bow Damage +20%.'
+  artwork: {fileID: 21300000, guid: d7180010c6615214595e12f24d178384, type: 3}
   energyCost: 2
   effectType: 3
   effectValue: 0

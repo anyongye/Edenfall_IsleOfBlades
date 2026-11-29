@@ -12,6 +12,10 @@ public class CardView : MonoBehaviour
     public TextMeshProUGUI cardDescriptionText;
     public Button cardButton;
 
+    [Header("Card Artwork")]
+    public Image cardIcon;
+
+
     public void Setup(
         CardData card,
         int cardIndex,
@@ -19,7 +23,15 @@ public class CardView : MonoBehaviour
         bool requirementsMet,
         Action<int> onCardClicked)
     {
+
         if (card == null) return;
+
+        if (cardIcon != null)
+        {
+            cardIcon.sprite = card.artwork;
+            cardIcon.enabled = card.artwork != null;
+        }
+
 
         cardNameText.text = card.cardName;
 

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93946e22883986d4b9e3bc5ad927d48a, type: 3}
+  m_Name: Windrunner
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: Windrunner
+  description: Movement Speed +10%.
+  artwork: {fileID: -1863795875525927119, guid: 83a16967dbabe5e4fb912df03c70e505, type: 3}
+  energyCost: 1
+  effectType: 10
+  effectValue: 0.1
+  requiredWeapon: 0

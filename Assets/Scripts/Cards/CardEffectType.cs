@@ -14,5 +14,9 @@ public enum CardEffectType
     // Weapon-specific upgrades
     BowPiercing,
     DancingSteel,
-    AddLightningChain
+    AddLightningChain,
+
+
+    HealPlayer,
+    IncreaseMoveSpeed
 }

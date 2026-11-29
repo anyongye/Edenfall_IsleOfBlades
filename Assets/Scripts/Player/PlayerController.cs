@@ -86,6 +86,19 @@ public class PlayerController : MonoBehaviour
         Debug.Log("Player Dash!");
     }
 
+    public void IncreaseMoveSpeed(float percentage)
+    {
+        if (percentage <= 0f)
+            return;
+
+        moveSpeed *= 1f + percentage;
+
+        Debug.Log(
+            "Movement speed increased to: " +
+            moveSpeed
+        );
+    }
+
     void OnDisable()
     {
         if (rb != null)

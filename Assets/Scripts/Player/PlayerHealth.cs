@@ -74,14 +74,34 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
+
     public void Heal(float amount)
     {
-        if (IsDead) return;
+        if (amount <= 0f || currentHealth <= 0f)
+            return;
+
+        float previousHealth = currentHealth;
 
         currentHealth = Mathf.Min(
             currentHealth + amount,
             maxHealth
         );
+
+        float actualHealing =
+            currentHealth - previousHealth;
+
+        Debug.Log(
+            "Player healed: " + actualHealing +
+            " HP. Current HP: " + currentHealth
+        );
+    }
+
+    public bool IsFullHealth
+    {
+        get
+        {
+            return currentHealth >= maxHealth;
+        }
     }
 
     public float GetCurrentHealth()

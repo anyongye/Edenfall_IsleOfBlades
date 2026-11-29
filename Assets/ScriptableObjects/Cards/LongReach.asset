@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: LongReach
   m_EditorClassIdentifier: Assembly-CSharp::CardData
   cardName: Long Reach
-  description: Increase all weapon range by 20%.
-  artwork: {fileID: 0}
+  description: All Weapon Range +20%.
+  artwork: {fileID: 7125580452961478011, guid: 83a16967dbabe5e4fb912df03c70e505, type: 3}
   energyCost: 1
   effectType: 2
   effectValue: 0.2
+  requiredWeapon: 0

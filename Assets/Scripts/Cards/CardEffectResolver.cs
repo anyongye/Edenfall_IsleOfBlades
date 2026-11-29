@@ -12,6 +12,10 @@ public class CardEffectResolver : MonoBehaviour
     private OrbitBladeWeapon blades;
     private RuneStaffWeapon staff;
 
+    [Header("Player References")]
+    public PlayerHealth playerHealth;
+    public PlayerController playerController;
+
     void Awake()
     {
         bow = GetComponent<AutoBow>();
@@ -26,6 +30,12 @@ public class CardEffectResolver : MonoBehaviour
 
         if (staff != null)
             staff.enabled = startWithStaff;
+
+        if (playerHealth == null)
+            playerHealth = GetComponent<PlayerHealth>();
+
+        if (playerController == null)
+            playerController = GetComponent<PlayerController>();
     }
 
     public bool HasWeapon(WeaponRequirement weapon)
@@ -47,7 +57,6 @@ public class CardEffectResolver : MonoBehaviour
 
         return false;
     }
-
 
     public bool CanApply(CardData card)
     {
@@ -77,11 +86,17 @@ public class CardEffectResolver : MonoBehaviour
             case CardEffectType.AddLightningChain:
                 return HasWeapon(WeaponRequirement.Staff);
 
+            case CardEffectType.HealPlayer:
+                return playerHealth != null &&
+                       !playerHealth.IsFullHealth;
+
+            case CardEffectType.IncreaseMoveSpeed:
+                return playerController != null;
+
             default:
                 return true;
         }
     }
-
 
     public void ApplyEffect(CardData card)
     {
@@ -163,6 +178,24 @@ public class CardEffectResolver : MonoBehaviour
 
             case CardEffectType.AddLightningChain:
                 staff.AddChain();
+                break;
+
+            // Eden's Blessing
+            case CardEffectType.HealPlayer:
+                if (playerHealth != null)
+                {
+                    playerHealth.Heal(card.effectValue);
+                }
+                break;
+
+            // Windrunner
+            case CardEffectType.IncreaseMoveSpeed:
+                if (playerController != null)
+                {
+                    playerController.IncreaseMoveSpeed(
+                        card.effectValue
+                    );
+                }
                 break;
         }
 

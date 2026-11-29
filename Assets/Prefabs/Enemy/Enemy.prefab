@@ -15,6 +15,8 @@ GameObject:
   - component: {fileID: 8285780381231622480}
   - component: {fileID: 5702645759909943168}
   - component: {fileID: 2080649722760418220}
+  - component: {fileID: 1093959239376760935}
+  - component: {fileID: -6384462664770561011}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -195,6 +197,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
   maxHealth: 30
+  hitEffectPrefab: {fileID: 4526348365915296409, guid: 614f7fe5d7ab8e44a8db2b518cdd5382, type: 3}
+  deathEffectPrefab: {fileID: 0}
+  hitEffectOffset: {x: 0, y: 0, z: 0}
+  hitEffectInterval: 0.08
 --- !u!114 &2080649722760418220
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -208,3 +214,44 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyContactDamage
   contactDamage: 10
+--- !u!95 &1093959239376760935
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4513809123530807282}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: dcbc6314946845147b2db25b1d4121b3, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &-6384462664770561011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4513809123530807282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f96c15ba52f90db4f845d4365330dde8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyDirectionalAnimator
+  animator: {fileID: 1093959239376760935}
+  walkDown: Goblin_Walk_Down
+  walkUp: Goblin_Walk_Up
+  walkLeft: Goblin_Walk_Left
+  walkRight: Goblin_Walk_Right
+  movementThreshold: 0.001
+  directionChangeInterval: 0.12
